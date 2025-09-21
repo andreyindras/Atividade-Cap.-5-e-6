@@ -1,0 +1,5 @@
+Questão 1:
+O valor impresso depende do local de definição da função. Tanto Python quanto JavaScript usam escopo estático (lexical).
+
+Questão 2:
+Ambas as linguagens (Python e JavaScript) implementam escopo estático. A função f() sempre acessa a variável x global (valor 10), independentemente de onde é chamada.

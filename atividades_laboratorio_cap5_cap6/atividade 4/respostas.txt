@@ -1,0 +1,7 @@
+Questão 1:
+Array: coleção de elementos homogêneos (todos do mesmo tipo).
+Registro/Objeto: agrupam diferentes tipos de dados em uma única entidade (heterogêneo).
+
+Questão 2:
+Array: quando precisamos de muitos elementos do mesmo tipo.
+Registro/Objeto: quando precisamos representar objetos mais complexos com vários atributos diferentes. 

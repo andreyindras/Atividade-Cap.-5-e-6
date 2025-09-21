@@ -1,0 +1,7 @@
+Questão 1:
+a é uma variável automática (local): é criada na pilha a cada chamada da função e destruída ao final da execução.
+b é uma variável estática: mantém seu valor na memória entre chamadas da função, preservando o estado.
+
+Questão 2:
+Variáveis automáticas têm tempo de vida limitado ao escopo da função.
+Variáveis estáticas têm tempo de vida igual ao do programa inteiro.

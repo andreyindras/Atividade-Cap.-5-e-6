@@ -1,0 +1,12 @@
+Questão 1:
+Java: Tipagem estática - os tipos são verificados em tempo de compilação.
+Python: Tipagem dinâmica - os tipos são verificados em tempo de execução.
+
+Questão 2:
+Java:
+Vantagens: Detecção precoce de erros, melhor performance, melhor IDE support
+Desvantagens: Menos flexibilidade, código mais verboso
+
+Python:
+Vantagens: Maior flexibilidade, código mais conciso, prototipagem rápida
+Desvantagens: Erros só aparecem em execução
